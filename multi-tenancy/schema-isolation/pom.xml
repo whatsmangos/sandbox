@@ -2,7 +2,7 @@
   xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
   <modelVersion>4.0.0</modelVersion>
   <groupId>org.camunda.bpm.tutorial</groupId>
-  <artifactId>camunda-tutorial-multi-tenancy</artifactId>
+  <artifactId>camunda-tutorial-multi-tenancy-schema-isolation</artifactId>
   <packaging>war</packaging>
   <name>camunda BPM - Tutorial - Tenant-Aware Process Application</name>
   <version>0.0.1-SNAPSHOT</version>
